@@ -59,5 +59,4 @@ int main() {
     return 0;
 }
 
-// for the record i did this about 45 mins after class ended and physically pumped my fists in the air when it worked. Kind of emberassing when im in a diff class. 
 
